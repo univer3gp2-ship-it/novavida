@@ -2,7 +2,7 @@
   
 "stream_url": "https://server22.srvsh.com.br:7048/stream",
   "app_name": "Nova Vida com Jesus",
-  "logo_url": "https://i.postimg.cc/y6LVLk5Q/Nova-vida-com-Jesus.png",
+  "logo_url": "https://i.postimg.cc/mrmvqNDb/Nova-Vida.jpg",
   "background_url": "https://i.postimg.cc/630WvgZD/945c0d4eda892385e0824f9826f90021.jpg",
   "bg_tint_color": "#2A1B9A",
   "bg_tint_opacity": 0.55,
@@ -26,8 +26,8 @@
   "home_cards": [
     {
       "enabled": true,
-      "title": "MEU CARD PERSONALIZADO",
-      "content": "ESSE É O SEGREDO PARA VENCER O MAL",
+      "title": "ESSE É O SEGREDO PARA VENCER O MAL",
+      "content": "Descubra o segredo para vencer o mal e encontrar Deus!",
       "image_url": "https://i.postimg.cc/TPvMgYsr/79248520.jpg",
       "click_url": "https://youtu.be/vhIHrae5CDk",
       "button_text": "Abrir",
