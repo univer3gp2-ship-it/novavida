@@ -27,11 +27,11 @@
     {
       "enabled": false,
       "title": "MEU CARD PERSONALIZADO",
-      "content": "Edite o texto e adicione a imagem e o link.",
-      "image_url": "",
-      "click_url": "",
+      "content": "ESSE É O SEGREDO PARA VENCER O MAL",
+      "image_url": "https://i.postimg.cc/TPvMgYsr/79248520.jpg",
+      "click_url": "https://youtu.be/vhIHrae5CDk",
       "button_text": "Abrir",
-      "seconds": 10,
+      "seconds": 15,
       "bg_color": "#2B3499",
       "text_color": "#FFFFFF"
     }
