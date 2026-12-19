@@ -25,7 +25,7 @@
   "enable_passage_card": true,
   "home_cards": [
     {
-      "enabled": false,
+      "enabled": true,
       "title": "MEU CARD PERSONALIZADO",
       "content": "ESSE É O SEGREDO PARA VENCER O MAL",
       "image_url": "https://i.postimg.cc/TPvMgYsr/79248520.jpg",
