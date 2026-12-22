@@ -31,7 +31,7 @@
       "image_url": "https://i.ibb.co/WvzT8y5h/Aben-oado-por-Deus.jpg",
       "click_url": "https://youtu.be/vhIHrae5CDk",
       "button_text": "Assistir",
-      "seconds": 15,
+      "seconds": 10,
       "bg_color": "#2B3499",
       "text_color": "#FFFFFF"
     }
@@ -43,7 +43,7 @@
   "enable_metadata": true,
   "enable_album_art": false,
   "enable_album_view": true,
-  "banner_interval_seconds": 5,
+  "banner_interval_seconds": 7,
   "reflection_seconds": 15,
   "passage_seconds": 15,
   "sponsor_label": "COLABORE E AJUDE SEU PET",
